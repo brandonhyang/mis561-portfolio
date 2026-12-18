@@ -3,7 +3,7 @@
 
 ## About Me
 
-I’m Brandon Yang, a graduate student in Business Analytics at the University of Arizona’s Eller College of Management. I’m interested in consumer insights and ecommerce analytics roles in fashion and beauty. This portfolio includes my MIS 561 projects in Excel, Tableau, Power BI through DataCamp, Adobe Express, and generative AI.
+I’m Brandon Yang, a graduate student in Business Analytics at the University of Arizona’s Eller College of Management. I’m interested in consumer insights and ecommerce analytics roles in fashion. This portfolio includes my MIS 561 projects in Excel, Tableau, Power BI through DataCamp, Adobe Express, and generative AI.
 
 [View my Tableau Public profile](https://public.tableau.com/app/profile/brandon.yang1397/vizzes) · [Connect with me on LinkedIn](https://www.linkedin.com/in/brandonyang4/)
 
