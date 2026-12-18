@@ -9,7 +9,7 @@ I’m Brandon Yang, a graduate student in Business Analytics at the University o
 
 ## Featured Work
 
-### Part 2 | Reduce discounts for 98 unprofitable accounts averaging more than 20% off
+### Reduce discounts for 98 unprofitable accounts averaging more than 20% off
 
 **Client:** Southwest Office Solutions · **For:** Marcus Reyes · **Decision:** Which customer accounts should Southwest prioritize for discount reductions?
 
@@ -21,7 +21,7 @@ I’m Brandon Yang, a graduate student in Business Analytics at the University o
 
 **Course log:** I built the Account Portfolio dashboard to explore profitability and service tiers. On the explanatory chart, I used red to highlight the accounts that met both conditions for review and labeled $0 profit as the break-even point. Keeping the other accounts gray lets Marcus see that some customers remain profitable even when their average discounts exceed 20%.
 
-### Part 3 | Replace 211 non-contactless cards early for $1,688
+### Replace 211 non-contactless cards early for $1,688
 
 **Client:** Bear Down Bank · **For:** Renee Castillo, Director of Card Operations · **Decision:** Which non-contactless cards should the bank prioritize for early replacement using its year-end budget?
 
@@ -33,7 +33,7 @@ I’m Brandon Yang, a graduate student in Business Analytics at the University o
 
 **Course log:** I used navy to highlight the cards recommended for early replacement and gray for the groups expiring sooner. This helps Renee identify the group with the longest wait, even though the largest bar represents cards expiring within six months. If I expanded the analysis, I would explore spending patterns to identify which cardholders would benefit most from early replacement.
 
-### Part 4 | Launch the Wildcat Rewards Card pilot with 128 eligible Gen Z customers
+### Launch the Wildcat Rewards Card pilot with 128 eligible Gen Z customers
 
 **Client:** Bear Down Bank · **For:** Jordan Ellis, VP of Card Growth · **Decision:** Which generation should receive the first Wildcat Rewards Card pilot mailing?
 
@@ -47,7 +47,7 @@ I’m Brandon Yang, a graduate student in Business Analytics at the University o
 
 ## More Work
 
-### Part 1 | Initial Ecommerce Profitability Analysis
+### Initial Ecommerce Profitability Analysis
 
 **Client:** Southwest Office Solutions · **Decision:** Which product subcategories should Southwest review for discounting and profitability?
 
