@@ -68,13 +68,19 @@ My Tableau training story brings together the following three Power BI assignmen
 
 **Course log:** One thing I liked about Power BI was how easily I could separate data within a column. For example, when values were separated by an underscore, I could select the underscore as the delimiter and split the values into new columns. I would use this approach again when cleaning data that follows a consistent pattern.
 
+[[View my Certificate of Completion - Introduction to Power BI]](https://github.com/brandonhyang/mis561-portfolio/blob/main/powerbi/Certificate%20of%20Completion%20-%20Introduction%20to%20Power%20BI%20.jpg) 
+
 #### Introduction to DAX in Power BI
 
 **Course log:** I used `Order2Delivery = DATEDIFF(Sales[OrderDate], Sales[DeliveryDueDate], DAY)` to calculate the number of days between each order’s placement and its delivery due date. I used a calculated column because each order has its own dates. With that value in the data model, Anita can filter by region or product line and compare the average time allowed for delivery without asking the BI team to recalculate it.
 
+[[View my Certificate of Completion - Introduction to DAX in PowerBI]](https://github.com/brandonhyang/mis561-portfolio/blob/main/powerbi/Certificate%20of%20Completion%20-%20Introduction%20to%20DAX%20in%20PowerBI.png) 
+
 #### Advancing in Power BI for Data Visualization
 
 **Course log:** My experience with these tools helped me decide when I would use each one. I would use Excel for quick calculations and data cleaning, Tableau to present a focused finding, and Power BI when multiple departments need to monitor performance over time. For example, I could use conditional formatting in a Power BI matrix to flag Southwest accounts with high discounts and negative profit. I want to build more experience publishing reports through Power BI Service, scheduling data refreshes, and managing access.
+
+[[View my Certificate of Completion - Data Visualization in Power BI]](https://github.com/brandonhyang/mis561-portfolio/blob/main/powerbi/Certificate%20of%20Completion%20-%20Data%20Visualization%20in%20Power%20BI.png) 
 
 ### Data Storytelling with Adobe Express | Explain the Gen Z pilot recommendation
 
