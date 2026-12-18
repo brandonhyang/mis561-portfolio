@@ -115,7 +115,7 @@ My Tableau training story brings together the following three Power BI assignmen
 
 ## How I Use AI
 
-Throughout MIS 561, I used generative AI to critique dashboard designs, improve written communication, refine the presentation of business recommendations, and generate visual assets. I evaluate AI-generated suggestions based on the data, the business objective, and the needs of the decision maker.
+Throughout MIS 561, I used generative AI to critique dashboard designs, improve written communication, and refine the presentation of business recommendations. I evaluate AI-generated suggestions based on the data, the business objective, and the needs of the decision maker.
 
 For my Southwest Office Solutions dashboard, I accepted the suggestion to label $0 profit as the break-even point but rejected adding an arrow that could introduce unnecessary visual clutter. For my contactless readiness dashboard, I accepted the suggestion to display card counts directly on the bars but rejected adding percentage labels because they were not necessary for the decision.
 
